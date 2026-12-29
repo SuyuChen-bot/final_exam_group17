@@ -49,7 +49,7 @@ def register_activity(
 
     # 9. 成功
     reg_id = db.insert_registration(clean_name, club, count, db_path=db_path)
-    return f"已報名{club}，共 {count} 人，報名編號 {reg_id}。"
+    return f"已報名{club}，共{count}人，報名編號{reg_id}。活動前一天會寄提醒信。"
 
 
 def get_quota_table(db_path: str = DB_NAME) -> list[list]:

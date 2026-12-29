@@ -23,6 +23,7 @@ def handle_cancel(reg_id: str):
 
 with gr.Blocks(title="AI 社團活動報名系統") as demo:
     gr.Markdown("# AI 社團活動報名系統")
+    gr.Markdown("使用說明：請輸入姓名與想報名的社團及人數（每次 1–5 人），系統將自動為您登記。")
 
     with gr.Tab("報名"):
         name_input = gr.Textbox(label="姓名", placeholder="請輸入您的姓名")

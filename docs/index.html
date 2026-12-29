@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 社團活動報名系統</title>
+  <style>
+    body { font-family: sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+    h1 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+    ul { padding-left: 20px; }
+    .badge { display: inline-block; background: #eef2ff; color: #3730a3; padding: 4px 10px; border-radius: 6px; margin: 4px 4px 4px 0; font-size: 0.95em; }
+  </style>
+</head>
+<body>
+  <h1>AI 社團活動報名系統</h1>
+  <p>使用 Gradio、SQLite 與 Groq API 打造的社團活動報名系統（Group 17）。</p>
+
+  <h2>開放報名社團</h2>
+  <div>
+    <span class="badge">吉他社</span>
+    <span class="badge">熱舞社</span>
+    <span class="badge">攝影社</span>
+    <span class="badge">桌遊社</span>
+    <span class="badge">羽球社</span>
+    <span class="badge">動漫社</span>
+    <span class="badge">志工社</span>
+  </div>
+
+  <h2>系統架構</h2>
+  <ul>
+    <li><code>config.py</code>：設定層（社團清單、名額與字數上限、模型名稱）</li>
+    <li><code>ai_service.py</code>：AI 呼叫與解讀層（Groq API 與假 AI）</li>
+    <li><code>db.py</code>：資料層（SQLite 報名紀錄與人數統計）</li>
+    <li><code>service.py</code>：應用邏輯層（輸入驗證、名額檢查、防重）</li>
+    <li><code>app.py</code>：介面層（Gradio 網頁介面）</li>
+  </ul>
+</body>
+</html>
